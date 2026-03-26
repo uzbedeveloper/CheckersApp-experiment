@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">CheckersApp</string>
+
+    <string name="donachaKey">pieceKey</string>
+    <string name="donachaColor">pieceColor</string>
+</resources>

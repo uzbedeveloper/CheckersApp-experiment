@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600777797253",
+    "project_id": "checkersappuz",
+    "storage_bucket": "checkersappuz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600777797253:android:f334ecfed641e28c4183ec",
+        "android_client_info": {
+          "package_name": "uz.murodxonov.checkersapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkrLj71pcIuE0CIsVZfYO9BBlKvCZhRnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
